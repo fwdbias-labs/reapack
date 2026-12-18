@@ -1,0 +1,29 @@
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# AI Agent & Editor Local State
+.cursor/
+.claude/
+.gemini/
+.agent/
+.agents/
+CLAUDE.local.md
+GEMINI.local.md
+
+# Local Scratch & OS Cruft
+scratch/
+tmp/
+*.tmp
+*.bak
+*.log
+.DS_Store
+Thumbs.db
+
+# REAPER Temp Files
+*.rpp-bak
+*.rpp-undo
+*.reapeaks
